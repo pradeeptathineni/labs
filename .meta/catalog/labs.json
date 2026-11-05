@@ -1465,14 +1465,14 @@
       "url": "https://roadmap.sh/projects/nginx-log-analyser"
     },
     "tracking": {
-      "status": "not-started",
+      "status": "complete",
       "dates": {
         "created": "2026-10-03",
-        "started": null,
-        "updated": "2026-10-12",
-        "completed": null
+        "started": "2026-11-05",
+        "updated": "2026-11-05",
+        "completed": "2026-11-05"
       },
-      "content_sha256": "ce0dfffc6ae4b6941bb69af7f20e8468655b5daeee0a74279c9eb532c8381eb7"
+      "content_sha256": "9368c288dda73470c8aa594229752cafbafeeeab0eec81194f0c059026740feb"
     },
     "niche": "code",
     "domain": "devops",
@@ -1501,7 +1501,7 @@
       "roadmap.sh"
     ],
     "exercise_link": "niches/code/devops/roadmap-sh/03-nginx-log-analyser/README.md#exercise-definition",
-    "solution_link": null,
+    "solution_link": "niches/code/devops/roadmap-sh/03-nginx-log-analyser/README.md#solution",
     "collection_notes": "niches/code/devops/roadmap-sh/README.md"
   },
   {

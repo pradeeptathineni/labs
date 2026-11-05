@@ -54,6 +54,10 @@ jobs:
         run: |
           python3 -m unittest discover -s niches/code/devops/roadmap-sh/02-log-archive-tool/tests -p 'test_*.py' -v
           bash niches/code/devops/roadmap-sh/02-log-archive-tool/tests/check-restore.sh
+      - name: Check the Nginx log analyser
+        run: |
+          bash -n niches/code/devops/roadmap-sh/03-nginx-log-analyser/src/analyse.sh
+          python3 -m unittest discover -s niches/code/devops/roadmap-sh/03-nginx-log-analyser/tests -v
       - name: Check the first Project Euler solution
         run: python3 -m unittest discover -s niches/code/mathematics/project-euler/01-multiples-of-3-or-5/tests -p 'test_*.py' -v
       - name: Check programming lab solutions

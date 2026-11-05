@@ -1,0 +1,27 @@
+Requests: 10
+
+Addresses (top 5):
+192.0.2.1 - 3 requests
+198.51.100.2 - 2 requests
+2001:db8::1 - 1 requests
+203.0.113.3 - 1 requests
+203.0.113.4 - 1 requests
+
+Paths (top 5):
+/ - 3 requests
+/health - 2 requests
+/api?q=one - 1 requests
+/docs - 1 requests
+/login - 1 requests
+
+Statuses (top 5):
+200 - 6 requests
+404 - 2 requests
+302 - 1 requests
+500 - 1 requests
+
+User agents (top 5):
+Browser One - 3 requests
+Example Bot - 3 requests
+Browser Two - 2 requests
+Health Check - 2 requests
