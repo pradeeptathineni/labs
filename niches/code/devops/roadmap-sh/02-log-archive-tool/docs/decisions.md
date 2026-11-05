@@ -31,3 +31,16 @@
 - Linux tests used the existing Docker image with no network access, a read-only source folder, and temporary output. No system logs were read or changed.
 - [GitHub Actions](https://github.com/pradeeptathineni/labs/actions/runs/38195854988) passed at `1597696`.
 - A direct command run saved a sample log. Restoring it with `tar` produced the same contents, and the original stayed in place.
+
+## Restore check, 2026-11-04
+
+- The tool and six tests were already complete at `8faca8a236dbdfed02386061ad5c1993c4dc9f13`. Added a runnable restore exercise rather than another archive implementation.
+- Reused Python's existing archive command and the installed Bash, `tar`, `cmp`, and `diff`. No dependency, copied challenge text, or new service was needed.
+- The command makes four synthetic files, including hidden, nested, empty, and spaced names. It restores all four and compares them with an untouched copy.
+- A second run adds a line. The check compares that restore with the changed source and verifies the earlier archive's bytes stayed unchanged.
+- An expected failed command writes output inside the source. It returned nonzero with `Choose an archive folder outside the log folder`. A sibling output folder then restored successfully.
+- Six existing tests passed. The restore command and a cold rerun from a fresh lab copy passed, each with three PASS messages. Bash syntax passed.
+- Environment: macOS 26.7.1 (25G241), Python 3.12.10, Bash 5.3.3, bsdtar 3.5.3 / libarchive 3.7.4, Git 2.55.0, jsonschema 4.26.0.
+- The original 2026-10-11 completion date stays intact. These checks cover disposable local files on this Mac. They do not prove Linux behavior, recovery after power loss, concurrent writers, untrusted extraction, or learning outcomes.
+- Added the restore check to the two existing hosted workflow gates. Their current results must be checked separately from the local results.
+- The metadata suite first ran 27 tests with two failures under system Python: missing `markdown_it` and DevRoadmaps parser prerequisites. Both failed tests passed under the existing `.meta/build/venv`, which has the declared importer dependencies. No packages were installed.

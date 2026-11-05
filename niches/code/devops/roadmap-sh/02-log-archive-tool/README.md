@@ -29,6 +29,33 @@
 python3 -m unittest discover -s tests -v
 ```
 
+### Try a full restore
+
+From the repository root, run this in Bash. It uses Python 3.9+, `tar`, `diff`, and `mktemp`, already available on the tested Mac. All inputs are made-up logs in a temporary folder. No system logs, credentials, or services are used.
+
+```bash
+bash niches/code/devops/roadmap-sh/02-log-archive-tool/tests/check-restore.sh
+```
+
+Expected PASS lines (the deliberate refusal also prints an error):
+
+```text
+PASS: restored hidden, nested, empty, and spaced filenames
+PASS: later changes leave the first archive unchanged
+PASS: unsafe output rejected; recovery archive restored
+```
+
+Read [the restore steps](tests/check-restore.sh) before running them. The script makes a sample folder, calls the existing tool, restores with `tar`, and compares every sample file with `diff`. A second archive includes a new log line while the first keeps its original bytes. Finally, it tries an output folder inside the logs, checks the refusal, and recovers with an output folder outside them.
+
+- A successful run returns 0 and removes only its temporary workspace. A failed run returns nonzero and prints the retained workspace path for inspection.
+- If Python or `tar` is missing, install it through your normal tool setup and rerun. No packages are installed by this exercise.
+- For “outside the log folder,” choose a sibling output folder, as the recovery step does.
+- For “archive.log could not be updated,” the archive already exists. Inspect the path in the error and fix the history destination before creating another archive. Do not assume the first archive was lost.
+- For a comparison failure, inspect the retained source and restored folders. Do not use live logs that are still changing.
+- Extract only this exercise's trusted, self-created archive into a fresh directory. This path does not qualify extraction of untrusted archives or a production backup policy.
+
+The original exercise remains linked above. The implementation and restore example are local work, with no copied upstream challenge text. [Verification and limits](docs/decisions.md#restore-check-2026-11-04) records the tested environment.
+
 ### Nightly archive
 
 At 1 AM in the machine's local time, using installed paths:
