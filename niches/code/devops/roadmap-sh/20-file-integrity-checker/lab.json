@@ -10,19 +10,22 @@
     "monitoring",
     "security"
   ],
+  "tools": [
+    "python"
+  ],
   "source": {
     "provider": "roadmap-sh",
     "item_id": "file-integrity-checker",
     "url": "https://roadmap.sh/projects/file-integrity-checker"
   },
   "tracking": {
-    "status": "not-started",
+    "status": "complete",
     "dates": {
       "created": "2026-10-03",
-      "started": null,
-      "updated": "2026-10-12",
-      "completed": null
+      "started": "2026-11-09",
+      "updated": "2026-11-09",
+      "completed": "2026-11-09"
     },
-    "content_sha256": "dccff38514ee4079dcc17548b4f76a51733ee1eb7710e4ecb9e63318bed2276a"
+    "content_sha256": "c85289cfe14c9eaabae924a029f4a732b51a014a6f8cfc0928899d36e6607d07"
   }
 }
