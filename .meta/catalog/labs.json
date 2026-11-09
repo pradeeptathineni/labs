@@ -5755,14 +5755,14 @@
       "revision": "82fe91a9fa4711f2c3f751fd66b2b94fd8894d0e"
     },
     "tracking": {
-      "status": "in-progress",
+      "status": "complete",
       "dates": {
         "created": "2026-10-12",
         "started": "2026-10-12",
-        "updated": "2026-10-12",
-        "completed": null
+        "updated": "2026-11-09",
+        "completed": "2026-11-09"
       },
-      "content_sha256": "b4a311661bdd7df24b49765a23ec573ed9ae1275343d8378f4d5d623ec27dd6e"
+      "content_sha256": "27369f06d75b24324fdda8ce6bd031690d0d8b58ccdef0184be97faaf1396f13"
     },
     "niche": "code",
     "domain": "programming",

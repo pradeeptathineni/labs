@@ -4,7 +4,7 @@
 
 **97 labs:** 41 Exercises · 41 Projects · 11 Problem Sets · 3 Challenges · 1 Question Bank
 
-16 complete · 1 in progress · 80 planned · 0 paused · 0 abandoned
+17 complete · 0 in progress · 80 planned · 0 paused · 0 abandoned
 
 > [!IMPORTANT]
 > Imported work is planned practice. Target skills are not demonstrated proficiency; certification goals are preparation, not credentials.
@@ -41,13 +41,14 @@
 
 - [Bash Error Handling](niches/code/programming/bash/exercism/error-handling/README.md#exercise-definition) — Handle command-line argument counts, quoting, and failure exit codes in a Bash script.<br>Exercise · Complete · Updated 2026-10-12 · `command-line` · `error-handling` · `shell-scripting` · `bash` · `bats` · `python` · `unittest` · [Solution](niches/code/programming/bash/exercism/error-handling/README.md#solution) · Completed 2026-10-12 · [ref](https://exercism.org/tracks/bash/exercises/error-handling)
 
+- [CSV Quiz](niches/code/programming/go/gophercises/csv-quiz/README.md#exercise-definition) — Build a CSV quiz command, then add a timer that can interrupt waiting for input.<br>Project · Complete · Updated 2026-11-09 · `automated-testing` · `command-line` · `data-parsing` · `go` · [Solution](niches/code/programming/go/gophercises/csv-quiz/README.md#solution) · Completed 2026-11-09 · [ref](https://github.com/gophercises/quiz/blob/82fe91a9fa4711f2c3f751fd66b2b94fd8894d0e/README.md)
+
 - [Grep in Python](niches/code/programming/python/exercism/grep/README.md#exercise-definition) — Implement a fixed-string file search with composable flags and deterministic output.<br>Exercise · Complete · Updated 2026-10-12 · `automated-testing` · `command-line` · `filesystems` · `text-processing` · `grep` · `python` · `unittest` · [Solution](niches/code/programming/python/exercism/grep/README.md#solution) · Completed 2026-10-12 · [ref](https://exercism.org/tracks/python/exercises/grep)
 
 
 ## In progress
 
-- [CSV Quiz](niches/code/programming/go/gophercises/csv-quiz/README.md#exercise-definition) — Build a CSV quiz command, then add a timer that can interrupt waiting for input.<br>Project · In progress · Updated 2026-10-12 · `automated-testing` · `command-line` · `data-parsing` · `go` · [Solution](niches/code/programming/go/gophercises/csv-quiz/README.md#solution) · [ref](https://github.com/gophercises/quiz/blob/82fe91a9fa4711f2c3f751fd66b2b94fd8894d0e/README.md)
-
+No labs in progress yet.
 
 ## [Browse labs](#browse-labs)
 
@@ -650,7 +651,7 @@ No labs initialized yet.
 
 `niches/code/programming/go/gophercises` · [ref](https://gophercises.com/)
 
-- [CSV Quiz](niches/code/programming/go/gophercises/csv-quiz/README.md#exercise-definition)<a id="lab-niches-code-programming-go-gophercises-csv-quiz"></a> — Build a CSV quiz command, then add a timer that can interrupt waiting for input.<br>Project · In progress · Updated 2026-10-12 · `automated-testing` · `command-line` · `data-parsing` · `go` · [Solution](niches/code/programming/go/gophercises/csv-quiz/README.md#solution) · [ref](https://github.com/gophercises/quiz/blob/82fe91a9fa4711f2c3f751fd66b2b94fd8894d0e/README.md)
+- [CSV Quiz](niches/code/programming/go/gophercises/csv-quiz/README.md#exercise-definition)<a id="lab-niches-code-programming-go-gophercises-csv-quiz"></a> — Build a CSV quiz command, then add a timer that can interrupt waiting for input.<br>Project · Complete · Updated 2026-11-09 · `automated-testing` · `command-line` · `data-parsing` · `go` · [Solution](niches/code/programming/go/gophercises/csv-quiz/README.md#solution) · Completed 2026-11-09 · [ref](https://github.com/gophercises/quiz/blob/82fe91a9fa4711f2c3f751fd66b2b94fd8894d0e/README.md)
 
 </details>
 
