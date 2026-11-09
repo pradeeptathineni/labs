@@ -6,11 +6,13 @@ package main
 import (
 	"bytes"
 	"errors"
+	"fmt"
 	"io"
 	"os"
 	"path/filepath"
 	"strings"
 	"testing"
+	"time"
 )
 
 // Check useful CSV inputs and the mistakes that should fail
@@ -73,7 +75,7 @@ func TestAskQuiz(t *testing.T) {
 
 	// Use two questions and keep the expected prompts explicit
 	questions := []question{{"First", "one"}, {"Second", "two"}}
-	prompts := "Question 1: First\nQuestion 2: Second\n"
+	prompts := "Press Enter to start.\nQuestion 1: First\nQuestion 2: Second\n"
 	cases := []struct {
 		name   string
 		input  string
@@ -83,14 +85,14 @@ func TestAskQuiz(t *testing.T) {
 		{"right", "one\ntwo\n", 2, prompts},
 		{"wrong", "no\ntwo\n", 1, prompts},
 		{"spaces", " one \n two \n", 2, prompts},
-		{"end of input", "", 0, "Question 1: First\n"},
+		{"end of input", "", 0, "Press Enter to start.\nQuestion 1: First\n"},
 	}
 
 	// Compare the actual prompts and score for each answer sequence
 	for _, example := range cases {
 		t.Run(example.name, func(t *testing.T) {
 			var output bytes.Buffer
-			got, err := askQuiz(questions, strings.NewReader(example.input), &output)
+			got, err := askQuiz(questions, io.NopCloser(strings.NewReader("\n"+example.input)), &output, time.Second)
 			if err != nil {
 				t.Fatal(err)
 			}
@@ -122,13 +124,13 @@ func TestStreamErrors(t *testing.T) {
 	questions := []question{{"First", "one"}}
 
 	// A broken input stream differs from ordinary end of input
-	_, err := askQuiz(questions, failedInput{}, io.Discard)
+	_, err := askQuiz(questions, io.NopCloser(failedInput{}), io.Discard, time.Second)
 	if !errors.Is(err, io.ErrUnexpectedEOF) {
 		t.Fatalf("got %v, want a read error", err)
 	}
 
 	// A broken output stream should stop before asking more questions
-	_, err = askQuiz(questions, strings.NewReader("one\n"), failedOutput{})
+	_, err = askQuiz(questions, io.NopCloser(strings.NewReader("\none\n")), failedOutput{}, time.Second)
 	if !errors.Is(err, io.ErrClosedPipe) {
 		t.Fatalf("got %v, want a write error", err)
 	}
@@ -149,7 +151,7 @@ func TestCommand(t *testing.T) {
 	}{
 		{"custom CSV", []string{"-csv", filename}, 0},
 		{"missing CSV", []string{"-csv", filename + ".missing"}, 1},
-		{"timer not built", []string{"-limit", "1"}, 2},
+		{"invalid limit", []string{"-limit", "0"}, 2},
 		{"extra argument", []string{"extra"}, 2},
 		{"help", []string{"-h"}, 0},
 	}
@@ -158,7 +160,7 @@ func TestCommand(t *testing.T) {
 	for _, example := range cases {
 		t.Run(example.name, func(t *testing.T) {
 			var output, errorOutput bytes.Buffer
-			code := run(example.args, strings.NewReader("one\nwrong\n"), &output, &errorOutput)
+			code := run(example.args, io.NopCloser(strings.NewReader("\none\nwrong\n")), &output, &errorOutput)
 			if code != example.code {
 				t.Fatalf("got code %d, want %d: %s", code, example.code, errorOutput.String())
 			}
@@ -170,5 +172,20 @@ func TestCommand(t *testing.T) {
 				t.Fatal("failure should write only to the error stream")
 			}
 		})
+	}
+}
+
+// Stop a blocked reader without leaving the scanner worker behind
+func TestTimeout(t *testing.T) {
+	reader, writer := io.Pipe()
+	defer writer.Close()
+	go func() { fmt.Fprintln(writer); fmt.Fprintln(writer, "one") }()
+	start := time.Now()
+	score, err := askQuiz([]question{{"First", "one"}, {"Second", "two"}}, reader, io.Discard, 50*time.Millisecond)
+	if err != nil || score != 1 {
+		t.Fatalf("score=%d err=%v", score, err)
+	}
+	if elapsed := time.Since(start); elapsed < 40*time.Millisecond || elapsed > time.Second {
+		t.Fatalf("timeout took %v", elapsed)
 	}
 }

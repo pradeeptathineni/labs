@@ -17,7 +17,7 @@ I use this shortlist to choose practical problems worth doing next. Planned mean
 | DevOps · Infrastructure as Code · Code | <a id="terraform-local"></a>[Terraform with Docker](https://developer.hashicorp.com/terraform/tutorials/docker-get-started) | Manage a local Docker container through Terraform plans, state, updates, and teardown. | [1 planned](niches/code/devops/infrastructure-as-code/terraform-docker/) |
 | Google Cloud · Code | <a id="gcp-cloud-run"></a>[Google Cloud Codelabs](https://codelabs.developers.google.com/?cat=Cloud) | Deploy a Python HTTP service from source and inspect the Cloud Run revision and response. | [1 planned](niches/code/cloud/gcp/google-codelabs/) |
 | Google Cloud · Code | <a id="gcp-challenge-labs"></a>[Google Cloud challenge labs](https://www.skills.google/catalog) | Configure an event-driven photo workflow and access permissions in a timed Google Cloud challenge. | [1 planned](niches/code/cloud/gcp/google-skills/) |
-| Programming · Go · Code | <a id="go-gophercises"></a>[Gophercises projects](https://gophercises.com/) | Build useful Go commands or services and test their input, output, and failure paths. | [1 in progress](niches/code/programming/go/gophercises/) |
+| Programming · Go · Code | <a id="go-gophercises"></a>[Gophercises projects](https://gophercises.com/) | Build useful Go commands or services and test their input, output, and failure paths. | [1 complete](niches/code/programming/go/gophercises/) |
 | Security · Web · Code | <a id="web-security"></a>[PortSwigger Web Security Academy](https://portswigger.net/web-security/all-labs) | Investigate client-controlled authorization and explain a server-side fix in a hosted lab. | [1 planned](niches/code/security/web/portswigger/) |
 
 ## Later contenders

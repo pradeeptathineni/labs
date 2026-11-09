@@ -14,3 +14,10 @@
   - Start on Enter, with a configurable limit.
   - Interrupt blocked input and retain the score.
   - Check worker cleanup after timeout.
+
+## 2026-11-09
+
+- Finished the timer with a single scanner worker, an unbuffered answer channel, and caller-owned scoring. Closing input and waiting for the worker makes timeout cleanup observable.
+- A real command test initially hung on macOS when closing ordinary stdin. The command now explicitly marks a separate stdin descriptor nonblocking before wrapping it with `os.NewFile`. It restores the original terminal flags before exit. See [Go's NewFile contract](https://pkg.go.dev/os#NewFile).
+- The deadline begins after the Enter prompt. Late answers cannot win a timer/channel race. One limit covers the whole quiz.
+- Input must support cancellation by close; tests use `io.Pipe`, and the command supplies a pollable Unix file. No uncancellable reader is accepted by the public command.
