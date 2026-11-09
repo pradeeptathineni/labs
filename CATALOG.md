@@ -4,7 +4,7 @@
 
 **97 labs:** 41 Exercises · 41 Projects · 11 Problem Sets · 3 Challenges · 1 Question Bank
 
-18 complete · 0 in progress · 79 planned · 0 paused · 0 abandoned
+19 complete · 0 in progress · 78 planned · 0 paused · 0 abandoned
 
 > [!IMPORTANT]
 > Imported work is planned practice. Target skills are not demonstrated proficiency; certification goals are preparation, not credentials.
@@ -26,6 +26,8 @@
 - [Log Archive Tool](niches/code/devops/roadmap-sh/02-log-archive-tool/README.md#exercise-definition) — Build a command-line tool that archives logs with a dated filename.<br>Project · Complete · Updated 2026-11-04 · `archiving` · `command-line` · `compression` · `log-management` · `timestamps` · `python` · [Solution](niches/code/devops/roadmap-sh/02-log-archive-tool/README.md#solution) · Completed 2026-10-11 · [ref](https://roadmap.sh/projects/log-archive-tool)
 
 - [Nginx Log Analyser](niches/code/devops/roadmap-sh/03-nginx-log-analyser/README.md#exercise-definition) — Analyze Nginx logs from the command line.<br>Project · Complete · Updated 2026-11-05 · `command-line` · `log-analysis` · `shell-scripting` · `text-processing` · `awk` · `bash` · [Solution](niches/code/devops/roadmap-sh/03-nginx-log-analyser/README.md#solution) · Completed 2026-11-05 · [ref](https://roadmap.sh/projects/nginx-log-analyser)
+
+- [Pomodoro Timer](niches/code/devops/roadmap-sh/12-pomodoro-timer/README.md#exercise-definition) — Build a Pomodoro tracker application.<br>Project · Complete · Updated 2026-11-09 · `accessibility` · `frontend-development` · `state-management` · `timer-logic` · `css` · `html` · `javascript` · [Solution](niches/code/devops/roadmap-sh/12-pomodoro-timer/README.md#solution) · Completed 2026-11-09 · [ref](https://roadmap.sh/projects/pomodoro-timer)
 
 - [File Integrity Checker](niches/code/devops/roadmap-sh/20-file-integrity-checker/README.md#exercise-definition) — Check application log files for tampering.<br>Project · Complete · Updated 2026-11-09 · `cryptographic-hashing` · `file-integrity` · `filesystems` · `monitoring` · `security` · `python` · [Solution](niches/code/devops/roadmap-sh/20-file-integrity-checker/README.md#solution) · Completed 2026-11-09 · [ref](https://roadmap.sh/projects/file-integrity-checker)
 
@@ -419,7 +421,7 @@ No labs initialized yet.
 
 11. [EC2 Instance](niches/code/devops/roadmap-sh/11-ec2-instance/README.md#exercise-definition)<a id="lab-niches-code-devops-roadmap-sh-11-ec2-instance"></a> — Create an EC2 instance and connect to it over SSH.<br>Project · Planned · Updated 2026-10-12 · `cloud-computing` · `networking` · `aws` · `ec2` · `ssh` · [ref](https://roadmap.sh/projects/ec2-instance)
 
-12. [Pomodoro Timer](niches/code/devops/roadmap-sh/12-pomodoro-timer/README.md#exercise-definition)<a id="lab-niches-code-devops-roadmap-sh-12-pomodoro-timer"></a> — Build a Pomodoro tracker application.<br>Project · Planned · Updated 2026-10-12 · `accessibility` · `frontend-development` · `state-management` · `timer-logic` · `css` · `html` · `javascript` · [ref](https://roadmap.sh/projects/pomodoro-timer)
+12. [Pomodoro Timer](niches/code/devops/roadmap-sh/12-pomodoro-timer/README.md#exercise-definition)<a id="lab-niches-code-devops-roadmap-sh-12-pomodoro-timer"></a> — Build a Pomodoro tracker application.<br>Project · Complete · Updated 2026-11-09 · `accessibility` · `frontend-development` · `state-management` · `timer-logic` · `css` · `html` · `javascript` · [Solution](niches/code/devops/roadmap-sh/12-pomodoro-timer/README.md#solution) · Completed 2026-11-09 · [ref](https://roadmap.sh/projects/pomodoro-timer)
 
 13. [Configuration Management](niches/code/devops/roadmap-sh/13-configuration-management/README.md#exercise-definition)<a id="lab-niches-code-devops-roadmap-sh-13-configuration-management"></a> — Write an Ansible playbook that configures a Linux server.<br>Project · Planned · Updated 2026-10-12 · `automation` · `configuration-management` · `idempotency` · `ansible` · `linux` · [ref](https://roadmap.sh/projects/configuration-management)
 
