@@ -1,0 +1,27 @@
+---
+- name: Copy the static site archive
+  ansible.builtin.copy:
+    src: site.tar.gz
+    dest: /tmp/lab-site.tar.gz
+    owner: root
+    group: root
+    mode: "0644"
+  register: site_archive
+
+- name: Ensure the web root exists
+  ansible.builtin.file:
+    path: /var/www/html
+    state: directory
+    owner: root
+    group: root
+    mode: "0755"
+
+- name: Extract the static site
+  ansible.builtin.unarchive:
+    src: /tmp/lab-site.tar.gz
+    dest: /var/www/html
+    remote_src: true
+    owner: root
+    group: root
+    mode: "0644"
+  when: site_archive.changed

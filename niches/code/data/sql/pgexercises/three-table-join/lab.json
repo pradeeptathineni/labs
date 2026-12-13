@@ -16,13 +16,13 @@
     "url": "https://pgexercises.com/questions/joins/threejoin.html"
   },
   "tracking": {
-    "status": "not-started",
+    "status": "complete",
     "dates": {
       "created": "2026-10-12",
-      "started": null,
-      "updated": "2026-10-12",
-      "completed": null
+      "started": "2026-12-13",
+      "updated": "2026-12-13",
+      "completed": "2026-12-13"
     },
-    "content_sha256": "7d1df9fbe147c763450a3f42d87bbc208e2c1d9c8adcdfaf785dc7ce6924c74e"
+    "content_sha256": "cc1568b3f2ed457288e66de5adcce6edda40e667a9f73e7e1149dfbce3dd38bd"
   }
 }

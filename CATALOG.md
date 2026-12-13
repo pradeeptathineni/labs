@@ -4,7 +4,7 @@
 
 **97 labs:** 41 Exercises · 41 Projects · 11 Problem Sets · 3 Challenges · 1 Question Bank
 
-19 complete · 0 in progress · 78 planned · 0 paused · 0 abandoned
+22 complete · 0 in progress · 75 planned · 0 paused · 0 abandoned
 
 > [!IMPORTANT]
 > Imported work is planned practice. Target skills are not demonstrated proficiency; certification goals are preparation, not credentials.
@@ -21,6 +21,8 @@
 
 - [Last-Mile Delivery - Agents for Automation](niches/code/ai/ml/uta-mccombs-ai-ml/07-last-mile-delivery/README.md#exercise-definition) — Handle delivery problems using tools, the playbook, customer messages, and review.<br>Project · Complete · Updated 2026-10-12 · `model-evaluation` · `orchestration` · `retrieval-augmented-generation` · `structured-output` · `workflow-automation` · `langchain` · `langgraph` · `openai` · `pydantic` · `python` · `sqlite` · `uta-mccombs-ai-ml` · [Solution](https://github.com/pradeeptathineni/uta-mccombs-ai-ml/blob/c4a93c06f1b7dee5d38248af36f4778aa849c870/6%20-%20AI%20Agents%20for%20Automation/Project_3_Full_Code_solution.ipynb) · Completed 2026-10-04 · [ref](https://github.com/pradeeptathineni/uta-mccombs-ai-ml/blob/c4a93c06f1b7dee5d38248af36f4778aa849c870/6%20-%20AI%20Agents%20for%20Automation/Project_3_Full_Code_master.ipynb)
 
+- [Join Members, Bookings, and Facilities](niches/code/data/sql/pgexercises/three-table-join/README.md#exercise-definition) — Join three relational tables and verify duplicate handling, projection, and result ordering.<br>Exercise · Complete · Updated 2026-12-13 · `data-validation` · `relational-querying` · `postgresql` · `sql` · [Solution](niches/code/data/sql/pgexercises/three-table-join/README.md#solution) · Completed 2026-12-13 · [ref](https://pgexercises.com/questions/joins/threejoin.html)
+
 - [Server Performance Stats](niches/code/devops/roadmap-sh/01-server-performance-stats/README.md#exercise-definition) — Write a script that reports basic Linux server performance statistics.<br>Project · Complete · Updated 2026-10-12 · `filesystems` · `performance-monitoring` · `process-inspection` · `resource-metrics` · `bash` · `linux` · [Solution](niches/code/devops/roadmap-sh/01-server-performance-stats/README.md#solution) · Completed 2026-10-11 · [ref](https://roadmap.sh/projects/server-stats)
 
 - [Log Archive Tool](niches/code/devops/roadmap-sh/02-log-archive-tool/README.md#exercise-definition) — Build a command-line tool that archives logs with a dated filename.<br>Project · Complete · Updated 2026-11-04 · `archiving` · `command-line` · `compression` · `log-management` · `timestamps` · `python` · [Solution](niches/code/devops/roadmap-sh/02-log-archive-tool/README.md#solution) · Completed 2026-10-11 · [ref](https://roadmap.sh/projects/log-archive-tool)
@@ -28,6 +30,8 @@
 - [Nginx Log Analyser](niches/code/devops/roadmap-sh/03-nginx-log-analyser/README.md#exercise-definition) — Analyze Nginx logs from the command line.<br>Project · Complete · Updated 2026-11-05 · `command-line` · `log-analysis` · `shell-scripting` · `text-processing` · `awk` · `bash` · [Solution](niches/code/devops/roadmap-sh/03-nginx-log-analyser/README.md#solution) · Completed 2026-11-05 · [ref](https://roadmap.sh/projects/nginx-log-analyser)
 
 - [Pomodoro Timer](niches/code/devops/roadmap-sh/12-pomodoro-timer/README.md#exercise-definition) — Build a Pomodoro tracker application.<br>Project · Complete · Updated 2026-11-09 · `accessibility` · `frontend-development` · `state-management` · `timer-logic` · `css` · `html` · `javascript` · [Solution](niches/code/devops/roadmap-sh/12-pomodoro-timer/README.md#solution) · Completed 2026-11-09 · [ref](https://roadmap.sh/projects/pomodoro-timer)
+
+- [Configuration Management](niches/code/devops/roadmap-sh/13-configuration-management/README.md#exercise-definition) — Write an Ansible playbook that configures a Linux server.<br>Project · Complete · Updated 2026-12-13 · `automation` · `configuration-management` · `idempotency` · `ansible` · `linux` · [Solution](niches/code/devops/roadmap-sh/13-configuration-management/README.md#solution) · Completed 2026-12-13 · [ref](https://roadmap.sh/projects/configuration-management)
 
 - [File Integrity Checker](niches/code/devops/roadmap-sh/20-file-integrity-checker/README.md#exercise-definition) — Check application log files for tampering.<br>Project · Complete · Updated 2026-11-09 · `cryptographic-hashing` · `file-integrity` · `filesystems` · `monitoring` · `security` · `python` · [Solution](niches/code/devops/roadmap-sh/20-file-integrity-checker/README.md#solution) · Completed 2026-11-09 · [ref](https://roadmap.sh/projects/file-integrity-checker)
 
@@ -38,6 +42,8 @@
 - [AWS Terraform Engineering Challenge](niches/code/devops/technical-assessments/eng-challenge-aws-terraform/README.md#exercise-definition) — Provision AWS web infrastructure with Terraform for a Reframe Data Services interview assessment.<br>Challenge · Complete · Updated 2026-10-12 · `infrastructure-as-code` · `networking` · `aws` · `bash` · `github-actions` · `make` · `terraform` · [Solution](https://github.com/pradeeptathineni/eng-challenge-aws-terraform) · Completed 2026-09-12 · [ref](https://github.com/pradeeptathineni/eng-challenge-aws-terraform/blob/main/docs/DevOpsChallenge.pdf)
 
 - [Rearc Quest — Cloud Deployment Challenge](niches/code/devops/technical-assessments/rearc-quest/README.md#exercise-definition) — Deploy a containerized web app on AWS for Rearc’s April 2023 interview assessment; solution repository is private.<br>Challenge · Complete · Updated 2026-10-12 · `ci-cd` · `infrastructure-as-code` · `networking` · `aws` · `circleci` · `docker` · `make` · `terraform` · [🔒 Solution](https://github.com/pradeeptathineni/quest) · Completed 2023-04-30 · [ref](https://github.com/rearc/quest/blob/bb266342603443fd168971406045ab5d1d29afcf/README.md)
+
+- [Build, Change, and Destroy Local Infrastructure](niches/code/devops/infrastructure-as-code/terraform-docker/build-change-destroy/README.md#exercise-definition) — Manage a local Docker container through Terraform plans, state, updates, and teardown.<br>Exercise · Complete · Updated 2026-12-13 · `idempotency` · `infrastructure-as-code` · `state-management` · `docker` · `nginx` · `terraform` · [Solution](niches/code/devops/infrastructure-as-code/terraform-docker/build-change-destroy/README.md#solution) · Completed 2026-12-13 · [ref](https://developer.hashicorp.com/terraform/tutorials/docker-get-started)
 
 - [Exercise 01 — Pod Basics](niches/code/devops/orchestration/kubernetes/cka/platformlab-exercises/01-pod-basics/README.md#exercise-definition) — Create a Pod with labels and resource limits, then inspect its state and network address.<br>Exercise · Complete · Updated 2026-10-12 · `orchestration` · `resource-management` · `kubernetes` · `cka` · [Solution](niches/code/devops/orchestration/kubernetes/cka/platformlab-exercises/01-pod-basics/README.md#solution) · Completed 2026-10-12 · [ref](https://github.com/theplatformlab/CKA-Certified-Kubernetes-Administrator/blob/802ee2f35412242b7c64be9861f0a7feac367b9e/exercises/01-pod-basics/README.md#tasks)
 
@@ -371,7 +377,7 @@ No labs initialized yet.
 
 `niches/code/data/sql/pgexercises` · [ref](https://pgexercises.com/questions/)
 
-- [Join Members, Bookings, and Facilities](niches/code/data/sql/pgexercises/three-table-join/README.md#exercise-definition)<a id="lab-niches-code-data-sql-pgexercises-three-table-join"></a> — Join three relational tables and verify duplicate handling, projection, and result ordering.<br>Exercise · Planned · Updated 2026-10-12 · `data-validation` · `relational-querying` · `postgresql` · `sql` · [ref](https://pgexercises.com/questions/joins/threejoin.html)
+- [Join Members, Bookings, and Facilities](niches/code/data/sql/pgexercises/three-table-join/README.md#exercise-definition)<a id="lab-niches-code-data-sql-pgexercises-three-table-join"></a> — Join three relational tables and verify duplicate handling, projection, and result ordering.<br>Exercise · Complete · Updated 2026-12-13 · `data-validation` · `relational-querying` · `postgresql` · `sql` · [Solution](niches/code/data/sql/pgexercises/three-table-join/README.md#solution) · Completed 2026-12-13 · [ref](https://pgexercises.com/questions/joins/threejoin.html)
 
 </details>
 
@@ -423,7 +429,7 @@ No labs initialized yet.
 
 12. [Pomodoro Timer](niches/code/devops/roadmap-sh/12-pomodoro-timer/README.md#exercise-definition)<a id="lab-niches-code-devops-roadmap-sh-12-pomodoro-timer"></a> — Build a Pomodoro tracker application.<br>Project · Complete · Updated 2026-11-09 · `accessibility` · `frontend-development` · `state-management` · `timer-logic` · `css` · `html` · `javascript` · [Solution](niches/code/devops/roadmap-sh/12-pomodoro-timer/README.md#solution) · Completed 2026-11-09 · [ref](https://roadmap.sh/projects/pomodoro-timer)
 
-13. [Configuration Management](niches/code/devops/roadmap-sh/13-configuration-management/README.md#exercise-definition)<a id="lab-niches-code-devops-roadmap-sh-13-configuration-management"></a> — Write an Ansible playbook that configures a Linux server.<br>Project · Planned · Updated 2026-10-12 · `automation` · `configuration-management` · `idempotency` · `ansible` · `linux` · [ref](https://roadmap.sh/projects/configuration-management)
+13. [Configuration Management](niches/code/devops/roadmap-sh/13-configuration-management/README.md#exercise-definition)<a id="lab-niches-code-devops-roadmap-sh-13-configuration-management"></a> — Write an Ansible playbook that configures a Linux server.<br>Project · Complete · Updated 2026-12-13 · `automation` · `configuration-management` · `idempotency` · `ansible` · `linux` · [Solution](niches/code/devops/roadmap-sh/13-configuration-management/README.md#solution) · Completed 2026-12-13 · [ref](https://roadmap.sh/projects/configuration-management)
 
 14. [IaC on DigitalOcean](niches/code/devops/roadmap-sh/14-iac-digitalocean/README.md#exercise-definition)<a id="lab-niches-code-devops-roadmap-sh-14-iac-digitalocean"></a> — Provision a DigitalOcean Droplet with Terraform.<br>Project · Planned · Updated 2026-10-12 · `cloud-computing` · `infrastructure-as-code` · `digitalocean` · `terraform` · [ref](https://roadmap.sh/projects/iac-digitalocean)
 
@@ -482,7 +488,7 @@ No labs initialized yet.
 
 `niches/code/devops/infrastructure-as-code/terraform-docker` · [ref](https://developer.hashicorp.com/terraform/tutorials/docker-get-started)
 
-- [Build, Change, and Destroy Local Infrastructure](niches/code/devops/infrastructure-as-code/terraform-docker/build-change-destroy/README.md#exercise-definition)<a id="lab-niches-code-devops-infrastructure-as-code-terraform-docker-build-change-destroy"></a> — Manage a local Docker container through Terraform plans, state, updates, and teardown.<br>Exercise · Planned · Updated 2026-10-12 · `idempotency` · `infrastructure-as-code` · `state-management` · `docker` · `nginx` · `terraform` · [ref](https://developer.hashicorp.com/terraform/tutorials/docker-get-started)
+- [Build, Change, and Destroy Local Infrastructure](niches/code/devops/infrastructure-as-code/terraform-docker/build-change-destroy/README.md#exercise-definition)<a id="lab-niches-code-devops-infrastructure-as-code-terraform-docker-build-change-destroy"></a> — Manage a local Docker container through Terraform plans, state, updates, and teardown.<br>Exercise · Complete · Updated 2026-12-13 · `idempotency` · `infrastructure-as-code` · `state-management` · `docker` · `nginx` · `terraform` · [Solution](niches/code/devops/infrastructure-as-code/terraform-docker/build-change-destroy/README.md#solution) · Completed 2026-12-13 · [ref](https://developer.hashicorp.com/terraform/tutorials/docker-get-started)
 
 </details>
 

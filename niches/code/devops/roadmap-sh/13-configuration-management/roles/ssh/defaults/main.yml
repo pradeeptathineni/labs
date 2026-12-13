@@ -1,0 +1,2 @@
+---
+ssh_public_key_file: "{{ playbook_dir }}/fixtures/lab_authorized_key.pub"
