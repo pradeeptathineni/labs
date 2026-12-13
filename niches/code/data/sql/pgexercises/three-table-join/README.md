@@ -20,6 +20,10 @@ The free browser query runner is enough. A local PostgreSQL setup is optional; i
 
 ## Solution
 
+Query: [`answer.sql`](answer.sql). It joins members to bookings by `memid`, then bookings to facilities by `facid`. Filtering to the two tennis courts before projection limits the result; `DISTINCT` removes repeated member/facility pairs created by multiple bookings, and the final ordering is by member then facility.
+
+I loaded the published `clubdata.sql` into a disposable PostgreSQL 16 container and ran the query. It returned 46 unique member/facility rows. A separate count found 797 tennis-court booking rows mapping to 46 unique pairs, with 36 pairs repeated by multiple bookings. The rows matched the exercise's expected result. The source page exposed its published query before I wrote mine, so this was a worked join and duplicate-handling verification, not a blind attempt. The sample database was not added to the repository.
+
 ## Takeaways
 
 ## Applications

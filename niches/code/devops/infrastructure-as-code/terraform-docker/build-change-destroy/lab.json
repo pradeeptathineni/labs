@@ -18,13 +18,13 @@
     "url": "https://developer.hashicorp.com/terraform/tutorials/docker-get-started"
   },
   "tracking": {
-    "status": "not-started",
+    "status": "complete",
     "dates": {
       "created": "2026-10-12",
-      "started": null,
-      "updated": "2026-10-12",
-      "completed": null
+      "started": "2026-12-13",
+      "updated": "2026-12-13",
+      "completed": "2026-12-13"
     },
-    "content_sha256": "7200d7935f8f9d7b546e40270eca80e001068f0252e11d4974082ca56cbc25b1"
+    "content_sha256": "5f96cd2ad506f6d199113d6a3bc0db0ea1ef3d48f322d4f4f1d4f3454e9f57fb"
   }
 }

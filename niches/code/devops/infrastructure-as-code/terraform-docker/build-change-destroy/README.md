@@ -21,6 +21,12 @@ Terraform CLI and a Docker engine. Follow the collection’s Build, Change, and 
 
 ## Solution
 
+[`main.tf`](main.tf) manages a pinned Nginx image and a container named `labs-terraform-nginx`. I initialized and validated the configuration, planned and applied the create, and confirmed the default Nginx page on `localhost:18080`. The no-change plan was empty after creation.
+
+Changing the published port from `18080` to `18081` made Terraform plan a container replacement. After applying it, the container served on port `18081` and the old port no longer responded. The resource addresses stayed `docker_container.nginx` and `docker_image.nginx`; the container ID changed from `d8c06ef2…` to `0f73080a…`. A follow-up plan reported no changes. I reviewed and applied the destroy plan and confirmed the managed container and Terraform state entries were absent.
+
+For Docker Desktop on macOS, set `DOCKER_HOST` to the Docker Desktop socket when running Terraform. Local state, provider files and saved plans are ignored; the provider lock file is kept for reproducible initialization.
+
 ## Takeaways
 
 ## Applications

@@ -1,0 +1,23 @@
+---
+- name: Add the supplied public key for the inventory user
+  become: true
+  vars:
+    authorized_keys_path: "/home/{{ ansible_user }}/.ssh/authorized_keys"
+  block:
+    - name: Ensure the SSH directory exists
+      ansible.builtin.file:
+        path: "/home/{{ ansible_user }}/.ssh"
+        state: directory
+        owner: "{{ ansible_user }}"
+        group: "{{ ansible_user }}"
+        mode: "0700"
+
+    - name: Ensure the public key is authorized
+      ansible.builtin.lineinfile:
+        path: "{{ authorized_keys_path }}"
+        line: "{{ lookup('file', ssh_public_key_file) }}"
+        create: true
+        owner: "{{ ansible_user }}"
+        group: "{{ ansible_user }}"
+        mode: "0600"
+        state: present

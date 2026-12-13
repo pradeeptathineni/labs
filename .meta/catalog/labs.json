@@ -981,14 +981,14 @@
       "url": "https://pgexercises.com/questions/joins/threejoin.html"
     },
     "tracking": {
-      "status": "not-started",
+      "status": "complete",
       "dates": {
         "created": "2026-10-12",
-        "started": null,
-        "updated": "2026-10-12",
-        "completed": null
+        "started": "2026-12-13",
+        "updated": "2026-12-13",
+        "completed": "2026-12-13"
       },
-      "content_sha256": "7d1df9fbe147c763450a3f42d87bbc208e2c1d9c8adcdfaf785dc7ce6924c74e"
+      "content_sha256": "cc1568b3f2ed457288e66de5adcce6edda40e667a9f73e7e1149dfbce3dd38bd"
     },
     "niche": "code",
     "domain": "data",
@@ -1017,7 +1017,7 @@
       "PostgreSQL Exercises"
     ],
     "exercise_link": "niches/code/data/sql/pgexercises/three-table-join/README.md#exercise-definition",
-    "solution_link": null,
+    "solution_link": "niches/code/data/sql/pgexercises/three-table-join/README.md#solution",
     "collection_notes": null
   },
   {
@@ -2057,14 +2057,14 @@
       "url": "https://roadmap.sh/projects/configuration-management"
     },
     "tracking": {
-      "status": "not-started",
+      "status": "complete",
       "dates": {
         "created": "2026-10-03",
-        "started": null,
-        "updated": "2026-10-12",
-        "completed": null
+        "started": "2026-12-13",
+        "updated": "2026-12-13",
+        "completed": "2026-12-13"
       },
-      "content_sha256": "8d29dcaf09a91e678922384ad74e26b45fbfc0cf8d7d3870a0712e022013b3a5"
+      "content_sha256": "c4c83f2b2a6ee40d6a70e8faec5ca4e9a5d6fc849c0af65c914d3e2fd7240759"
     },
     "niche": "code",
     "domain": "devops",
@@ -2093,7 +2093,7 @@
       "roadmap.sh"
     ],
     "exercise_link": "niches/code/devops/roadmap-sh/13-configuration-management/README.md#exercise-definition",
-    "solution_link": null,
+    "solution_link": "niches/code/devops/roadmap-sh/13-configuration-management/README.md#solution",
     "collection_notes": "niches/code/devops/roadmap-sh/README.md"
   },
   {
@@ -3071,14 +3071,14 @@
       "url": "https://developer.hashicorp.com/terraform/tutorials/docker-get-started"
     },
     "tracking": {
-      "status": "not-started",
+      "status": "complete",
       "dates": {
         "created": "2026-10-12",
-        "started": null,
-        "updated": "2026-10-12",
-        "completed": null
+        "started": "2026-12-13",
+        "updated": "2026-12-13",
+        "completed": "2026-12-13"
       },
-      "content_sha256": "7200d7935f8f9d7b546e40270eca80e001068f0252e11d4974082ca56cbc25b1"
+      "content_sha256": "5f96cd2ad506f6d199113d6a3bc0db0ea1ef3d48f322d4f4f1d4f3454e9f57fb"
     },
     "niche": "code",
     "domain": "devops",
@@ -3108,7 +3108,7 @@
       "Terraform with Docker"
     ],
     "exercise_link": "niches/code/devops/infrastructure-as-code/terraform-docker/build-change-destroy/README.md#exercise-definition",
-    "solution_link": null,
+    "solution_link": "niches/code/devops/infrastructure-as-code/terraform-docker/build-change-destroy/README.md#solution",
     "collection_notes": null
   },
   {
